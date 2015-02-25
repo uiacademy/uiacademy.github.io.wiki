@@ -1,6 +1,3 @@
- Individualus darbas
-
-
 Sukurti viešbučių paieškos sistemos vartotojo sąsają pritaikant gautas teorines žinias. Studentams duotas API, kurį taikant kuriama vartotojo sąsaja. Individualaus darbo metu svetainę perašysime kelis kartus siekiant vis geresnių rezultatų. Etapai:
 * Pradinė svetainė - sukuriama vieno puslapio svetainė, kuri turi paieškos lauką. Vartotojui įvedus miestą ir paspaudus paieškos mygtuką randami pirmi 10 viešbučiai ir atvaizduojami svetainėje.
 * Papildyti svetainę:
